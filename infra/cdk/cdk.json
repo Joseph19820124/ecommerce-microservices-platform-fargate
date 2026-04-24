@@ -1,0 +1,6 @@
+{
+  "app": "..\\..\\gradlew.bat -q :infra-cdk:run",
+  "context": {
+    "@aws-cdk/core:newStyleStackSynthesis": true
+  }
+}

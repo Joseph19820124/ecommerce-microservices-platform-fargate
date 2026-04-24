@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: inventory-mgmt-service
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

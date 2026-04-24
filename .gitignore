@@ -1,0 +1,17 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+.vscode/
+.DS_Store
+Thumbs.db
+cdk.out/
+node_modules/
+dist/
+local-toolchain/

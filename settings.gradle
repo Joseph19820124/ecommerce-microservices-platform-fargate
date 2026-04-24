@@ -1,0 +1,32 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+        maven {
+            url = uri('https://repo.spring.io/release')
+        }
+    }
+}
+
+rootProject.name = 'ecommerce-microservices-platform'
+
+def serviceProjects = [
+    'auth-service',
+    'product-service',
+    'buy-service',
+    'payment-service',
+    'order-mgmt-service',
+    'inventory-mgmt-service',
+    'cart-service',
+    'user-profile-service',
+    'notification-service',
+    'api-gateway-service'
+]
+
+serviceProjects.each { serviceName ->
+    include(serviceName)
+    project(":${serviceName}").projectDir = file("services/${serviceName}")
+}
+
+include('infra-cdk')
+project(':infra-cdk').projectDir = file('infra/cdk')

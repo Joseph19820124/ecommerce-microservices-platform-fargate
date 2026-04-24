@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: api-gateway-service
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
