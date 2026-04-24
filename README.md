@@ -33,10 +33,16 @@ docs/             Architecture notes
 
 ## Local containers
 
-`docker-compose.yml` builds and runs all services locally:
+`docker-compose.yml` builds each service from the monorepo root and runs all ten services locally:
 
 ```powershell
 docker compose up --build
+```
+
+To build a single image, point Docker at the root context and the service-specific Dockerfile:
+
+```powershell
+docker build -f .\services\auth-service\Dockerfile -t ecommerce-platform/auth-service:local .
 ```
 
 ## AWS deployment with CDK
